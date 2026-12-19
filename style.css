@@ -42,6 +42,8 @@ ol.steps li:not(:last-child)::after{content:"\2192";position:absolute;right:-22p
 .pair.three img{aspect-ratio:auto}
 section h3{margin:26px 0 8px;font-size:1.15rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:18px}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(460px,1fr))}
+.grid.wide figure img{aspect-ratio:2/1;object-fit:contain;background:#fff}
 figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 figure img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#ddd}
 figcaption{padding:10px 12px;font-size:.88rem;color:var(--muted);line-height:1.45}
@@ -59,6 +61,7 @@ footer{margin-top:50px;padding:26px 0 40px;border-top:1px solid var(--line);colo
   body{font-size:16px}
   .pair,.pair.three{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .grid.wide{grid-template-columns:1fr}
   figcaption{font-size:.8rem;padding:8px}
   .hero img{height:60vh}
   section{padding-top:34px}
